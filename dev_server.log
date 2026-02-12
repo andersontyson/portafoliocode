@@ -1,0 +1,24 @@
+
+> portfolio@0.1.0 dev
+> next dev -p 3004
+
+  ▲ Next.js 14.2.15
+  - Local:        http://localhost:3004
+
+ ✓ Starting...
+ ✓ Ready in 2.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 1328ms (564 modules)
+ HEAD / 200 in 1648ms
+ ✓ Compiled /api/github in 394ms (56 modules)
+ GET /api/github 200 in 518ms
+ ✓ Compiled /api/contact in 65ms (58 modules)
+--- NEW LEAD RECEIVED (CRM BASE) ---
+Name: Test User
+Email: test@example.com
+Message: Hello, this is a test lead.
+Timestamp: 2026-02-12T14:23:28.155Z
+-----------------------------------
+ POST /api/contact 200 in 111ms
+ ✓ Compiled /sitemap.xml in 229ms (90 modules)
+ GET /sitemap.xml 200 in 652ms
